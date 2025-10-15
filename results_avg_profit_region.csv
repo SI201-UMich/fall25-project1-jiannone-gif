@@ -1,0 +1,9 @@
+key,subkey,value
+Central,avg_profit_margin,-0.1041
+Central,avg_profit_per_order,17.09
+East,avg_profit_margin,0.1672
+East,avg_profit_per_order,32.14
+South,avg_profit_margin,0.1635
+South,avg_profit_per_order,28.86
+West,avg_profit_margin,0.2195
+West,avg_profit_per_order,33.85

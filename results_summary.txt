@@ -1,0 +1,21 @@
+Average Profit and Margin by Region
+South: profit/order=28.86 margin=0.1635
+West: profit/order=33.85 margin=0.2195
+Central: profit/order=17.09 margin=-0.1041
+East: profit/order=32.14 margin=0.1672
+
+Top region by profit/order: West
+
+Sales by Discount Bin within Category
+Furniture
+  0–9.9%: $256025.27
+  20%+: $411781.76
+  10–19.9%: $74192.77
+Office Supplies
+  0–9.9%: $442150.0
+  20%+: $272572.88
+  10–19.9%: $4324.15
+Technology
+  20%+: $443009.88
+  0–9.9%: $389733.2
+  10–19.9%: $3410.95
